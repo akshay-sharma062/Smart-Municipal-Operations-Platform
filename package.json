@@ -1,0 +1,16 @@
+{
+  "name": "smart-municipal-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart Municipal Operations & Intelligence Platform for Nagar Nigam / Municipal Corporation",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:shared": "npm --prefix shared run build",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:backend": "npm --prefix backend test",
+    "seed:demo": "npm --prefix backend run seed:demo"
+  }
+}
+
