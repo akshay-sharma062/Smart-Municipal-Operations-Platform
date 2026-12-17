@@ -8,7 +8,9 @@ export const env = {
   nodeEnv: process.env.NODE_ENV || 'development',
   port: parseInt(process.env.PORT || '5000', 10),
   apiPrefix: process.env.API_PREFIX || '/api/v1',
-  corsOrigin: process.env.CORS_ORIGIN || 'http://localhost:3000',
+  corsOrigin:
+    process.env.CORS_ORIGIN ||
+    'http://localhost:3000,https://smart-municipal-operations-platform.vercel.app',
   defaultTimezone: process.env.DEFAULT_TIMEZONE || 'Asia/Kolkata',
   demoMode: process.env.DEMO_MODE !== 'false',
 
@@ -29,7 +31,9 @@ export const env = {
   gpsOfflineThresholdSeconds: parseInt(process.env.GPS_OFFLINE_THRESHOLD_SECONDS || '300', 10),
   gpsRetentionDays: parseInt(process.env.GPS_RETENTION_DAYS || '90', 10),
 
-  localUploadDir: process.env.LOCAL_UPLOAD_DIR || path.resolve(process.cwd(), 'uploads'),
+  localUploadDir:
+    process.env.LOCAL_UPLOAD_DIR ||
+    (process.env.VERCEL ? '/tmp/uploads' : path.resolve(process.cwd(), 'uploads')),
   osrmBaseUrl: process.env.OSRM_BASE_URL || 'https://router.project-osrm.org',
 };
 
